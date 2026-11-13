@@ -16,12 +16,11 @@
 import sys
 import os
 from datetime import date
-import sphinx_rtd_theme
-from pkg_resources import get_distribution
+from importlib.metadata import version as get_version
 
 # -- Project information -----------------------------------------------------
 
-version = get_distribution("km3db").version
+version = get_version("km3db")
 short_version = ".".join(version.split(".")[:2])
 project = "km3db {}".format(short_version)
 copyright = "{0}, Tamas Gal".format(date.today().year)
@@ -70,7 +69,6 @@ sphinx_gallery_conf = {
 # a list of builtin themes.
 #
 html_theme = "sphinx_rtd_theme"
-html_theme_path = [sphinx_rtd_theme.get_html_theme_path()]
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
